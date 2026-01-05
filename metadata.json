@@ -1,0 +1,7 @@
+{
+  "name": "Attendance Manager",
+  "description": "A comprehensive member management and attendance tracking system with a soft pink theme, calendar integration, and point-based attendance checks.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
